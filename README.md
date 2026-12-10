@@ -1,0 +1,1 @@
+# Database-of-selectors-in-excel-from-different-platforms-
